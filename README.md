@@ -2,9 +2,7 @@
 
 > End-to-End CI/CD Pipeline for a Spring Boot application using **GitLab CI/CD**, **Maven**, **Docker**, **Trivy**, **SonarQube**, and **Docker Compose** with a **Self-Hosted GitLab Runner**.
 
----
-
-# Project Overview
+## Project Overview
 
 This project demonstrates the implementation of a complete Enterprise CI/CD pipeline for a Spring Boot application.
 
@@ -12,9 +10,7 @@ The pipeline automates the entire software delivery lifecycle starting from sour
 
 The primary objective of this project is to simulate a real-world DevOps workflow followed in modern software development teams.
 
----
-
-# Architecture
+## Architecture
 
 > **CI/CD Pipeline Architecture**
 
@@ -22,9 +18,7 @@ The primary objective of this project is to simulate a real-world DevOps workflo
 <img src="architecture/architecture.png" width="100%">
 </p>
 
----
-
-# CI/CD Workflow
+## CI/CD Workflow
 
 ```text
 Developer
@@ -56,9 +50,7 @@ GitLab CI/CD Pipeline
                     Spring Boot Application
 ```
 
----
-
-# Technologies Used
+## Technologies Used
 
 | Category                | Technologies              |
 | ----------------------- | ------------------------- |
@@ -74,11 +66,9 @@ GitLab CI/CD Pipeline
 | Runner                  | GitLab Self Hosted Runner |
 | Operating System        | CentOS Linux              |
 
----
+## Pipeline Stages
 
-#  Pipeline Stages
-
-## Unit Testing
+### Unit Testing
 
 Executes Maven Unit Tests before building the application.
 
@@ -86,9 +76,7 @@ Executes Maven Unit Tests before building the application.
 mvn test
 ```
 
----
-
-## Trivy Security Scan
+### Trivy Security Scan
 
 Scans the project filesystem and application dependencies for known vulnerabilities.
 
@@ -96,9 +84,7 @@ Scans the project filesystem and application dependencies for known vulnerabilit
 trivy fs .
 ```
 
----
-
-## SonarQube Code Analysis
+### SonarQube Code Analysis
 
 Performs Static Code Analysis to identify
 
@@ -109,7 +95,7 @@ Performs Static Code Analysis to identify
 * Technical Debt
 * Code Coverage
 
-## Maven Build
+### Maven Build
 
 Packages the Spring Boot application into an executable JAR file.
 
@@ -123,9 +109,7 @@ Output
 target/database_service_project-0.0.5-SNAPSHOT.jar
 ```
 
----
-
-## Docker Build
+### Docker Build
 
 Creates a Docker Image from the packaged Spring Boot application.
 
@@ -133,9 +117,7 @@ Creates a Docker Image from the packaged Spring Boot application.
 docker build -t prathamesh45/boardgitlab:latest .
 ```
 
----
-
-## Docker Hub Push
+### Docker Hub Push
 
 Pushes the Docker Image to Docker Hub.
 
@@ -143,9 +125,7 @@ Pushes the Docker Image to Docker Hub.
 docker push prathamesh45/boardgitlab:latest
 ```
 
----
-
-## Deployment
+### Deployment
 
 Deploys the latest Docker Image using Docker Compose.
 
@@ -158,9 +138,7 @@ Deployment Process
 * Verify deployment
 * Perform health check
 
----
-
-# Repository Structure
+## Repository Structure
 
 ```text
 SPRINGBOOT-GITLAB-CICD
@@ -182,9 +160,7 @@ SPRINGBOOT-GITLAB-CICD
 └── screenshots/
 ```
 
----
-
-# Pipeline Features
+## Pipeline Features
 
 * Automated Unit Testing
 * Automated Security Scanning
@@ -197,91 +173,27 @@ SPRINGBOOT-GITLAB-CICD
 * Self Hosted GitLab Runner
 * Docker Compose Based Deployment
 
----
+## Screenshots
 
-# Screenshots
+### GitLab Pipeline
+![](screenshots/gitlab-pipeline.png)
 
-## GitLab Pipeline
+### Unit Test
+![](screenshots/unit_Test.png)
 
-> Add pipeline screenshot here
+### Trivy Scan
+![](screenshots/trivy-report.png)
 
-```
-screenshots/gitlab-pipeline.png
-```
+### SonarQube Dashboard
+![](screenshots/sonarqube-dashboard.png)
 
----
+### Docker Hub Repository
+![](screenshots/dockerhub.png)
 
-## Unit Test
+### Running Application
+![](screenshots/application.png)
 
-> Add Unit Test screenshot here
-
-```
-screenshots/unit_Test.png
-```
-
----
-
-## Trivy Scan
-
-> Add Trivy Scan screenshot here
-
-```
-screenshots/trivy-report.png
-```
-
----
-
-## SonarQube Dashboard
-
-> Add SonarQube screenshot here
-
-```
-screenshots/sonarqube-dashboard.png
-```
-
----
-
-## Docker Hub Repository
-
-> Add Docker Hub screenshot here
-
-```
-screenshots/dockerhub.png
-```
-
----
-
-## Running Application
-
-> Add Application screenshot here
-
-```
-screenshots/application.png
-```
-
----
-
-# Project Highlights
-
-✔ End-to-End Enterprise CI/CD Pipeline
-
-✔ GitLab Self Hosted Runner Configuration
-
-✔ Automated Build & Deployment
-
-✔ Docker Based Application Delivery
-
-✔ Security Scanning using Trivy
-
-✔ Static Code Analysis using SonarQube
-
-✔ Containerized Spring Boot Application
-
-✔ Docker Compose Deployment
-
----
-
-# Future Enhancements
+## Future Enhancements
 
 * Nexus Repository Integration
 * Kubernetes Deployment
@@ -295,14 +207,9 @@ screenshots/application.png
 * Email Notifications
 * Monitoring using Prometheus & Grafana
 
----
-
-# Author
+## Author
 
 **Prathamesh Mane**
 
 DevOps Engineer | Cloud Engineer | Linux | Docker | Kubernetes | GitLab CI/CD
-
----
-
 
