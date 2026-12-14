@@ -193,20 +193,6 @@ SPRINGBOOT-GITLAB-CICD
 ### Running Application
 ![](screenshots/application.png)
 
-## Future Enhancements
-
-* Nexus Repository Integration
-* Kubernetes Deployment
-* Helm Charts
-* AWS EC2 Deployment
-* Amazon EKS Deployment
-* GitLab Environments
-* Blue-Green Deployment
-* Rolling Updates
-* Slack Notifications
-* Email Notifications
-* Monitoring using Prometheus & Grafana
-
 ## Author
 
 **Prathamesh Mane**
